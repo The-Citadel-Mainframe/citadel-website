@@ -288,6 +288,12 @@
 "25 November 2026": "25 novembre 2026",
 "Featured // OS": "In evidenza // OS",
 "CitadelOS &amp; Cortega": "CitadelOS e Cortega",
+"<span class=\"when\">25 Nov 2026</span> Seconda - Ultima Mano is released on Steam, free for all owners of Seconda.": "<span class=\"when\">25 nov 2026</span> Seconda - Ultima Mano viene rilasciato su Steam, gratis per tutti i possessori di Seconda.",
+"<b>Free for all owners of Seconda.</b> The DLC is available on Steam at no cost for everyone who owns the base game.": "<b>Gratis per tutti i possessori di Seconda.</b> Il DLC è disponibile su Steam senza costi per chiunque possieda il gioco base.",
+"Price": "Prezzo",
+"Free for owners of Seconda": "Gratis per i possessori di Seconda",
+"Download on Steam": "Scarica su Steam",
+"Download — unavailable": "Download — non disponibile"
 };
   var lang = "en";
 
