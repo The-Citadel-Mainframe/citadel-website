@@ -281,7 +281,8 @@
 "!! HOSTILE CONTACT !!": "!! CONTATTO OSTILE !!",
 "BEST:": "RECORD:",
 ">>> CRITICAL DAMAGE <<<": ">>> DANNO CRITICO <<<",
-">>> IMPACT <<<": ">>> IMPATTO <<<"
+">>> IMPACT <<<": ">>> IMPATTO <<<",
+"70%": "70%",
 };
   var lang = "en";
 
