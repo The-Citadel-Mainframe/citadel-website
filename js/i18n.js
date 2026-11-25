@@ -283,6 +283,11 @@
 ">>> CRITICAL DAMAGE <<<": ">>> DANNO CRITICO <<<",
 ">>> IMPACT <<<": ">>> IMPATTO <<<",
 "70%": "70%",
+"<span class=\"when\">25 Nov 2026</span> Seconda - Ultima Mano is released on Steam.": "<span class=\"when\">25 nov 2026</span> Seconda - Ultima Mano viene rilasciato su Steam.",
+"25 Nov 2026": "25 nov 2026",
+"25 November 2026": "25 novembre 2026",
+"Featured // OS": "In evidenza // OS",
+"CitadelOS &amp; Cortega": "CitadelOS e Cortega",
 };
   var lang = "en";
 
