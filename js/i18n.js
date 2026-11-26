@@ -293,7 +293,23 @@
 "Price": "Prezzo",
 "Free for owners of Seconda": "Gratis per i possessori di Seconda",
 "Download on Steam": "Scarica su Steam",
-"Download — unavailable": "Download — non disponibile"
+"Download — unavailable": "Download — non disponibile",
+"Human control": "Controllo umano",
+"Citadel Father": "Citadel Father",
+"Component": "Componente",
+"State": "Stato",
+"Detail": "Dettaglio",
+"—": "—",
+"15": "15",
+"70%": "70%",
+"20": "20",
+"10": "10",
+"25": "25",
+"5%": "5%",
+"25%": "25%",
+"5": "5",
+"Screenshot of the main map: the CITADEL emblem in the center with PROGRAMS, FATHER SIGNALS, SYSTEM and NETWORK around it": "Screenshot della mappa principale: l'emblema CITADEL al centro con PROGRAMS, FATHER SIGNALS, SYSTEM e NETWORK intorno",
+"Screenshot of the main map with all branches open: programs, system settings and network modes, with Tor only selected in green": "Screenshot della mappa principale con tutti i rami aperti: programmi, impostazioni di sistema e modalità di rete, con Solo Tor selezionato in verde",
 };
   var lang = "en";
 
