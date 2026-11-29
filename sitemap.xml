@@ -2,27 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://the-citadel-mainframe.github.io/citadel-website/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://the-citadel-mainframe.github.io/citadel-website/home.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://the-citadel-mainframe.github.io/citadel-website/apps.html</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://the-citadel-mainframe.github.io/citadel-website/games.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <loc>https://the-citadel-mainframe.github.io/citadel-website/project.html</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://the-citadel-mainframe.github.io/citadel-website/contact.html</loc>
     <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://the-citadel-mainframe.github.io/citadel-website/citadelos.html</loc>
-    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
     <loc>https://the-citadel-mainframe.github.io/citadel-website/commissions.html</loc>
@@ -30,6 +22,6 @@
   </url>
   <url>
     <loc>https://the-citadel-mainframe.github.io/citadel-website/about.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>
