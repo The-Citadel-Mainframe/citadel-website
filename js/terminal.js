@@ -65,12 +65,15 @@
     function openHash(){
       var id = decodeURIComponent((location.hash || "").slice(1)); if(!id) return;
       var el = document.getElementById(id);
-      if(el && el.tagName === "DETAILS"){ el.open = true; el.scrollIntoView(); }
+      if(el && el.tagName === "DETAILS"){
+        for(var p = el; p; p = p.parentElement) if(p.tagName === "DETAILS") p.open = true;
+        el.scrollIntoView();
+      }
     }
     openHash(); window.addEventListener("hashchange", openHash);
   })();
 
-  /* ---- Play button on the Escape Subsector 086 card (games page) ---- */
+  /* ---- Play button on the Escape Subsector 086 entry (project page) ---- */
   (function(){
     var btn = document.querySelector("[data-play-escape]");
     if(!btn) return;
@@ -109,14 +112,12 @@
     var hist = [], hi = 0;
     var CMDS = {
       "openhome":["home.html","Home"], "home":["home.html","Home"],
-      "openappdev":["apps.html","App Development"], "openappdevelopment":["apps.html","App Development"], "openappdevelopments":["apps.html","App Development"], "appdev":["apps.html","App Development"], "openapps":["apps.html","App Development"],
-      "opengamedev":["games.html","Game Development"], "opengamedevelopment":["games.html","Game Development"], "gamedev":["games.html","Game Development"], "opengames":["games.html","Game Development"],
-      "opencitadelos":["citadelos.html","CitadelOS"], "citadelos":["citadelos.html","CitadelOS"], "opencortega":["citadelos.html","CitadelOS"], "cortega":["citadelos.html","CitadelOS"],
+      "openproject":["project.html","Project"], "project":["project.html","Project"], "openprojects":["project.html","Project"], "projects":["project.html","Project"], "openprogetti":["project.html","Project"], "progetti":["project.html","Project"],
       "openabout":["about.html","About the Team"], "about":["about.html","About the Team"], "aboutus":["about.html","About the Team"], "openaboutus":["about.html","About the Team"], "openteam":["about.html","About the Team"], "team":["about.html","About the Team"],
       "opencommissions":["commissions.html","Commissions"], "commissions":["commissions.html","Commissions"], "commission":["commissions.html","Commissions"], "opencommission":["commissions.html","Commissions"], "hire":["commissions.html","Commissions"], "hirecitadel":["commissions.html","Commissions"],
       "seekcitadel":["contact.html","Contact"], "contact":["contact.html","Contact"], "opencontact":["contact.html","Contact"]
     };
-    var LABEL = { "home.html":"open Home", "apps.html":"open AppDev", "games.html":"open GameDev", "citadelos.html":"open CitadelOS", "about.html":"open About", "commissions.html":"open Commissions", "contact.html":"seek Citadel" };
+    var LABEL = { "home.html":"open Home", "project.html":"open Project", "about.html":"open About", "commissions.html":"open Commissions", "contact.html":"seek Citadel" };
     function say(text, cls){
       var p = document.createElement("p"); if(cls) p.className = cls; p.textContent = text; cout.appendChild(p);
       while(cout.children.length > 60) cout.removeChild(cout.firstChild);
@@ -182,9 +183,7 @@
       if(c==="help" || c==="?" || c==="h"){
         say(T("Available commands:"));
         say(T("open Home — the Citadel home"));
-        say(T("open AppDev — App Development"));
-        say(T("open GameDev — Game Development"));
-        say(T("open CitadelOS — CitadelOS and Cortega development timeline"));
+        say(T("open Project — all Citadel software, by status"));
         say(T("open About — About the Team"));
         say(T("open Commissions — hire the Citadel technicians"));
         say(T("seek Citadel — Contact"));

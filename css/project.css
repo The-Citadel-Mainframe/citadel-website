@@ -1,0 +1,58 @@
+/* Project page: Cortega portrait + project explorer. Extends terminal.css. */
+
+/* Cortega ASCII portrait: full-page animated background */
+.cortega-bg{position:fixed;inset:0;z-index:0;display:flex;align-items:center;justify-content:center;overflow:hidden;pointer-events:none;opacity:.42;user-select:none;-webkit-user-select:none}
+pre.cortega{margin:0;text-align:left;text-shadow:none;flex:none}
+pre.cortega .cr{white-space:pre}
+pre.cortega .cr::after{content:" "}
+pre.cortega .c1{color:#6a6a6a}
+pre.cortega .c2{color:#a8a8a8}
+pre.cortega .c3{color:#e0e0e0}
+pre.cortega .c4{color:#d03a2f}
+pre.cortega .c5{color:var(--red)}
+pre.cortega .c6{color:var(--hi);text-shadow:0 0 5px rgba(255,59,48,.9)}
+body[data-page="project"] .screen{position:relative;z-index:1}
+@media (max-width:700px){.cortega-bg{opacity:.34}}
+@media (prefers-reduced-motion:no-preference){
+  pre.cortega{animation:cflick 7s infinite steps(1)}
+  @keyframes cflick{0%,91%,100%{opacity:1}92%{opacity:.86}93%{opacity:1}96%{opacity:.93}97%{opacity:1}}
+}
+
+/* explorer */
+.explorer{border:1px solid var(--red);background:rgba(8,1,1,.7);box-shadow:0 0 0 1px #000,0 0 18px rgba(255,59,48,.18),inset 0 0 30px rgba(255,59,48,.06)}
+.ex-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.4rem 1rem;padding:.35rem .8rem;background:var(--red);color:#000;font-size:.8rem;letter-spacing:.14em;text-shadow:none}
+.ex-tools{display:flex;flex-wrap:wrap;gap:.4rem}
+.ex-tools button{font:inherit;letter-spacing:.08em;text-transform:uppercase;background:#000;color:var(--red);border:1px solid #000;padding:.05rem .6rem;cursor:pointer}
+.ex-tools button:hover,.ex-tools button:focus-visible{background:var(--red);color:#000;outline:none}
+.ex-tree{padding:.7rem .8rem .8rem}
+.explorer summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:.6rem;padding:.3rem .5rem;letter-spacing:.08em}
+.explorer summary::-webkit-details-marker{display:none}
+.explorer summary::before{content:"[+]";flex:none;color:var(--red)}
+.explorer details[open]>summary::before{content:"[-]"}
+.explorer summary:hover,.explorer summary:focus-visible{background:rgba(255,59,48,.14);outline:none}
+.explorer summary:focus-visible{outline:1px solid var(--red);outline-offset:-1px}
+.ex-name{min-width:0;overflow-wrap:anywhere}
+.ex-dir>summary{text-transform:uppercase;color:var(--red)}
+.ex-dir>summary .ex-name::after{content:"\\";color:var(--dim)}
+.ex-count{margin-left:auto;flex:none;color:var(--grey);text-shadow:none;font-size:.8rem}
+.ex-file>summary{color:var(--hi)}
+.ex-file[open]>summary{background:rgba(255,59,48,.1)}
+/* tree branches */
+.ex-list{list-style:none;margin:0 0 .5rem 1.15rem;padding:0}
+.ex-list>li{position:relative;padding-left:1.3rem}
+.ex-list>li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1px solid var(--dim);opacity:.6}
+.ex-list>li:last-child::before{bottom:auto;height:1.15rem}
+.ex-list>li::after{content:"";position:absolute;left:0;top:1.15rem;width:1.05rem;border-top:1px solid var(--dim);opacity:.6}
+.ex-file{scroll-margin-top:1rem}
+.ex-body{margin:.3rem 0 .9rem .5rem;border:1px dashed var(--line);padding:.2rem .9rem .6rem;background:rgba(5,0,0,.62)}
+.ex-body .shots.real.land{grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr))}
+.ex-body .shots.real.pair{grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr))}
+.ex-actions{margin:.4rem 0}
+@media (max-width:520px){
+  .ex-tree{padding:.5rem .3rem}
+  .ex-list{margin-left:.7rem}
+  .ex-list>li{padding-left:.8rem}
+  .ex-list>li::after{width:.7rem}
+  .ex-body{margin-left:0;padding:.1rem .6rem .5rem}
+  .ex-body .shots.real:not(.land){grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem}
+}

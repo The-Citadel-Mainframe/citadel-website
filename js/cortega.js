@@ -24,7 +24,7 @@
   blank(13, 19, 199, 236);
   put(14, 200, "CITADEL // AI CORE", 5);
   put(16, 200, "CORTEGA", 6);
-  put(18, 200, "STATUS: IN DEVELOPMENT", 5);
+  put(18, 200, "STATUS: Sleeping Agent", 5);
 
   /* ---- typed HUD (left) ---- */
   var HUD_ROWS = [78, 80, 82], HUD_COL = 19;
