@@ -322,7 +322,12 @@
 "open Project — all Citadel software, by status": "open Project — tutto il software Citadel, per stato",
 "open Project": "open Project",
 "The codename of the sequel to Seconda: a roguelite dungeon crawler.": "Nome in codice del sequel di Seconda: un dungeon crawler roguelite.",
-"In development": "In sviluppo"
+"In development": "In sviluppo",
+"DBT Gestionale is the Windows desktop software developed by The Citadel for Dual Brothers Tech. It replaces Excel: repairs, cash movements and a monthly dashboard, local data, automatic backups, Excel import and signed, secure updates, with personal GitHub access.": "DBT Gestionale è il software desktop per Windows sviluppato da The Citadel per Dual Brothers Tech. Sostituisce Excel: gestione di riparazioni, movimenti e cruscotto mensile, dati in locale, backup automatici, importazione da Excel e aggiornamenti firmati e sicuri, con accesso personale GitHub.",
+"There is no public release: the software is private and exclusive to Dual Brothers.": "Non c'è nessuna release pubblica perché il software è privato ed esclusivo per Dual Brothers.",
+"DBT Gestionale screenshot: repairs register with filters and job list": "Screenshot di DBT Gestionale: registro lavori con filtri ed elenco",
+"DBT Gestionale screenshot: income and expenses with filters and totals": "Screenshot di DBT Gestionale: incassi e uscite con filtri e totali",
+"DBT Gestionale screenshot: monthly dashboard summary": "Screenshot di DBT Gestionale: riepilogo mensile del cruscotto"
 };
   var lang = "en";
 
