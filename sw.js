@@ -1,9 +1,9 @@
 /* Citadel service worker — offline support. Bump VERSION when files change. */
-var VERSION = "citadel-v14";
-var CORE = ["./","index.html","home.html","project.html","contact.html","commissions.html","about.html","404.html",
-  "css/terminal.css","css/project.css","js/cortega.js","js/project.js","js/cortega-art.js","js/i18n.js","js/config.js","js/terminal.js","js/player.js","js/offline.js",
+var VERSION = "citadel-v15";
+var CORE = ["./","index.html","commissions.html","about.html","404.html","home.html","project.html","contact.html",
+  "css/map.css","css/page.css","js/i18n.js","js/map.js","js/player.js","js/page.js","js/offline.js","js/redirect.js","data/projects.json",
   "games/escape-subsector-086/game.js","games/escape-subsector-086/style.css",
-  "fonts/vt323.woff2","fonts/cyber-blast.woff2","assets/flag-gb.svg","assets/flag-it.svg","assets/favicon.png","assets/apple-touch-icon.png"];
+  "fonts/vt323.woff2","assets/favicon.png"];
 var SCOPE = new URL(self.registration.scope);
 
 self.addEventListener("install", function(e){

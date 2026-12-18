@@ -1,0 +1,481 @@
+{
+ "version": "1.0.0",
+ "stacks": [
+  {
+   "id": "mainframe",
+   "n": "01",
+   "title": "MAINFRAME",
+   "building": 1,
+   "pos": [
+    0,
+    0
+   ],
+   "side": "right"
+  },
+  {
+   "id": "gamedev",
+   "n": "02",
+   "title": "GAMEDEV",
+   "building": 2,
+   "pos": [
+    -360,
+    -130
+   ],
+   "side": "left"
+  },
+  {
+   "id": "software",
+   "n": "03",
+   "title": "SOFTWARE DEV",
+   "building": 3,
+   "pos": [
+    360,
+    130
+   ],
+   "side": "right"
+  },
+  {
+   "id": "media",
+   "n": "04",
+   "title": "SOCIAL MEDIA",
+   "building": 4,
+   "pos": [
+    360,
+    -150
+   ],
+   "side": "right"
+  }
+ ],
+ "projects": [
+  {
+   "id": "homepage",
+   "stack": "mainframe",
+   "floor": 1,
+   "name": {
+    "en": "Homepage",
+    "it": "Homepage"
+   },
+   "tag": "root",
+   "kind": "site",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "Entry point of The Citadel: a bastion dedicated to Continuity.",
+    "it": "Punto d'ingresso di The Citadel: un bastione dedicato alla Continuità."
+   },
+   "tech": [
+    "HTML",
+    "CSS",
+    "JS"
+   ],
+   "version": "",
+   "links": [],
+   "cat": "site"
+  },
+  {
+   "id": "about",
+   "stack": "mainframe",
+   "floor": 2,
+   "name": {
+    "en": "About Us",
+    "it": "Chi siamo"
+   },
+   "tag": "info",
+   "kind": "site",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "Identity, philosophy and structure of The Citadel.",
+    "it": "Identità, filosofia e struttura di The Citadel."
+   },
+   "tech": [],
+   "version": "",
+   "links": [
+    {
+     "label": {
+      "en": "Open page",
+      "it": "Apri pagina"
+     },
+     "url": "about.html"
+    }
+   ],
+   "cat": "site"
+  },
+  {
+   "id": "commissioni",
+   "stack": "mainframe",
+   "floor": 3,
+   "name": {
+    "en": "Commissions",
+    "it": "Commissioni"
+   },
+   "tag": "open",
+   "kind": "site",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "Websites, Android apps, Windows and Linux software, small game mods and maintenance for external clients.",
+    "it": "Siti web, app Android, software Windows e Linux, piccole mod e manutenzione per clienti esterni."
+   },
+   "tech": [],
+   "version": "",
+   "links": [
+    {
+     "label": {
+      "en": "Open page",
+      "it": "Apri pagina"
+     },
+     "url": "commissions.html"
+    },
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/a63x9C8D5z"
+    }
+   ],
+   "cat": "site"
+  },
+  {
+   "id": "seconda",
+   "stack": "gamedev",
+   "floor": 1,
+   "name": {
+    "en": "Seconda",
+    "it": "Seconda"
+   },
+   "tag": "game",
+   "kind": "game",
+   "state": "completed",
+   "draft": false,
+   "desc": {
+    "en": "A post-apocalyptic videogame set in Italy, published by CDDN Productions. Released on Steam on 10 November 2025, it has been in the hands of Team Citadel since September 2026, after Videogame Collective.",
+    "it": "Videogioco post-apocalittico ambientato in Italia, pubblicato da CDDN Productions. Uscito su Steam il 10 novembre 2025, da settembre 2026 è nelle mani del Team Citadel, dopo Videogame Collective."
+   },
+   "tech": [
+    "RPG Maker MZ",
+    "JavaScript",
+    "NW.js"
+   ],
+   "version": "4.2.0",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/4127470/Seconda/"
+    }
+   ],
+   "shots": [
+    "seconda/seconda-1.jpg",
+    "seconda/seconda-2.jpg",
+    "seconda/seconda-3.jpg"
+   ],
+   "cat": "apps"
+  },
+  {
+   "id": "ultima-mano",
+   "stack": "gamedev",
+   "floor": 2,
+   "name": {
+    "en": "Seconda: Ultima Mano",
+    "it": "Seconda: Ultima Mano"
+   },
+   "tag": "game",
+   "kind": "game",
+   "state": "completed",
+   "draft": false,
+   "desc": {
+    "en": "A DLC for Seconda by Team Citadel: a new NPC and a card game strongly inspired by Italian Scopa. Invite friends to play in co-op and bet food on the match. Free for all owners of Seconda since 25 November 2026.",
+    "it": "DLC di Seconda del Team Citadel: un nuovo NPC e un gioco di carte fortemente ispirato alla Scopa. Invita gli amici in co-op e scommetti cibo sulla partita. Gratis per chi possiede Seconda, dal 25 novembre 2026."
+   },
+   "tech": [
+    "RPG Maker MZ",
+    "JavaScript"
+   ],
+   "version": "1.2",
+   "links": [
+    {
+     "label": "Steam",
+     "url": "https://store.steampowered.com/app/4632430/Seconda_Ultima_Mano/"
+    }
+   ],
+   "shots": [
+    "ultimamano/ultimamano-1.jpg",
+    "ultimamano/ultimamano-2.jpg",
+    "ultimamano/ultimamano-3.jpg"
+   ],
+   "cat": "apps"
+  },
+  {
+   "id": "escape-086",
+   "stack": "gamedev",
+   "floor": 3,
+   "name": {
+    "en": "Escape Subsector 086",
+    "it": "Escape Subsector 086"
+   },
+   "tag": "game",
+   "kind": "game",
+   "state": "completed",
+   "draft": false,
+   "desc": {
+    "en": "An ASCII endless runner by Team Citadel, set in a Citadel subsector in containment failure. Jump, slide and parry as the run gets faster. Play in the browser with keyboard or touch. Music: “kill TIME” by Subsector086Compiler.",
+    "it": "Endless runner ASCII del Team Citadel, in un sottosettore Citadel in avaria di contenimento. Salta, scivola e para mentre la corsa accelera. Si gioca nel browser con tastiera o touch. Musica: “kill TIME” di Subsector086Compiler."
+   },
+   "tech": [
+    "HTML",
+    "JS"
+   ],
+   "version": "1.0",
+   "links": [
+    {
+     "label": {
+      "en": "Play",
+      "it": "Gioca"
+     },
+     "action": "play-escape"
+    }
+   ],
+   "shots": [
+    "escape/escape-1.jpg",
+    "escape/escape-2.jpg",
+    "escape/escape-3.jpg"
+   ],
+   "cat": "apps"
+  },
+  {
+   "id": "ashes",
+   "stack": "gamedev",
+   "floor": 4,
+   "name": {
+    "en": "Ashes of a Solar System",
+    "it": "Ashes of a Solar System"
+   },
+   "tag": "game",
+   "kind": "game",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "Dark space sim for PC, developed by Team Citadel. You start with a neutral ship and zero reputation. You can end up founding your own faction, with fleets, stations and colonies, or joining one of the solar system's powers. Singleplayer, with co-op for up to 4 players in development.\n\nThe solar system is contested by three human powers, each with its own punk aesthetic: United Earth Nations (solarpunk), Government of Artemis on the Moon (nasapunk) and Martian Underground Federation (sovietpunk). Monolith, a neutral station in the asteroid belt, and the Void Raiders pirates complete the picture. Venus and Mercury are contested bodies, with an economy based on mining, production and trade.",
+    "it": "Space sim dark per PC, sviluppato da Team Citadel. Si parte da una nave neutrale e da zero reputazione. Si arriva a fondare una propria fazione, con flotte, stazioni e colonie, oppure a unirsi a una delle potenze del sistema solare. Singleplayer, con co-op fino a 4 giocatori in sviluppo.\n\nIl sistema solare è conteso da tre potenze umane, ognuna con la propria estetica punk: United Earth Nations (solarpunk), Government of Artemis sulla Luna (nasapunk) e Martian Underground Federation (sovietpunk). Monolith, stazione neutrale nella fascia di asteroidi, e i pirati Void Raiders completano il quadro. Venere e Mercurio sono corpi contesi, con economia basata su estrazione, produzione e commercio."
+   },
+   "features": {
+    "en": [
+     "Dogfights and fleet battles with Leviathans",
+     "Hyperjump from a 3D map",
+     "First-person station interiors",
+     "Quests, research and upgrades",
+     "PS1-style graphics, dark and military tone",
+     "Mouse and keyboard or gamepad controls",
+     "Languages: English and Italian"
+    ],
+    "it": [
+     "Dogfight e battaglie tra flotte con Leviatani",
+     "Ipersalto da mappa 3D",
+     "Interni di stazioni in prima persona",
+     "Quest, ricerche e potenziamenti",
+     "Grafica stile PS1, tono dark e militare",
+     "Comandi mouse e tastiera o pad",
+     "Lingue: inglese e italiano"
+    ]
+   },
+   "tech": [
+    "TypeScript",
+    "Three.js",
+    "Vite",
+    "Electron"
+   ],
+   "version": "0.5.0",
+   "links": [],
+   "cat": "apps",
+   "note": {
+    "en": "In development. No release date.",
+    "it": "In sviluppo. Nessuna data di uscita."
+   }
+  },
+  {
+   "id": "nao",
+   "stack": "software",
+   "floor": 1,
+   "name": {
+    "en": "NAO (Nike Adapt Open)",
+    "it": "NAO (Nike Adapt Open)"
+   },
+   "tag": "android",
+   "kind": "app",
+   "state": "completed",
+   "draft": false,
+   "desc": {
+    "en": "A free, open-source Android app that keeps Nike Adapt BB 2.0 shoes usable after the official app was discontinued: laces, presets, lights and battery. It is not on any store: build it from the GitHub source.",
+    "it": "App Android gratuita e open source per continuare a usare le Nike Adapt BB 2.0 dopo la dismissione dell'app ufficiale: lacci, preset, luci e batteria. Non è su nessuno store: si compila dal sorgente su GitHub."
+   },
+   "tech": [
+    "Kotlin",
+    "Android SDK",
+    "Bluetooth"
+   ],
+   "version": "1.0",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/The-Citadel-Mainframe/NAO-Release"
+    }
+   ],
+   "shots": [
+    "nao/nao-1.jpg",
+    "nao/nao-2.jpg",
+    "nao/nao-3.jpg"
+   ],
+   "notice": {
+    "en": "NAO is an independent project by Citadel. It is not affiliated with, or endorsed by, Nike, Inc.",
+    "it": "NAO è un progetto indipendente di Citadel. Progetto non affiliato a Nike."
+   },
+   "cat": "apps"
+  },
+  {
+   "id": "dual-brothers",
+   "stack": "software",
+   "floor": 2,
+   "name": {
+    "en": "Dual Brothers Ecosystem",
+    "it": "Dual Brothers Ecosystem"
+   },
+   "tag": "draft",
+   "kind": "client",
+   "state": "active",
+   "draft": true,
+   "desc": {
+    "en": "Client work for Dual Brothers Tech (repair lab). Three products: static website (Italian, WhatsApp repair-request form), Android diagnostics app 1.0.0 (no permissions, no account, no tracking; Google Play release prepared) and DBT Gestionale 1.4.0, a private Windows management software (repairs, movements, dashboard, Excel import, encrypted backups, LAN sync with hybrid post-quantum encryption, signed updates).",
+    "it": "Lavori per Dual Brothers Tech (laboratorio di riparazioni). Tre prodotti: sito statico (italiano, modulo di richiesta riparazione via WhatsApp), app Android di diagnostica 1.0.0 (nessun permesso, nessun account, nessun tracciamento; pubblicazione su Google Play preparata) e DBT Gestionale 1.4.0, software gestionale Windows privato (riparazioni, movimenti, dashboard, importazione Excel, backup cifrati, sincronizzazione LAN con crittografia post-quantistica ibrida, aggiornamenti firmati)."
+   },
+   "tech": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Kotlin",
+    "Jetpack Compose",
+    "C#",
+    ".NET 10",
+    "SQLite"
+   ],
+   "version": "App 1.0.0 / Gestionale 1.4.0",
+   "links": [
+    {
+     "label": "DBT Website",
+     "url": "https://dual-brothers-tech.github.io/DBT-Official-Static-Website/"
+    }
+   ],
+   "shots": [
+    "dbt-site/dbt-site-1.jpg",
+    "dual/dual-1.jpg",
+    "dbt-gestionale/dbt-gestionale-1.jpg"
+   ],
+   "cat": "clients"
+  },
+  {
+   "id": "megastructure",
+   "stack": "media",
+   "floor": 1,
+   "name": {
+    "en": "The Citadel Megastructure",
+    "it": "The Citadel Megastructure"
+   },
+   "tag": "discord",
+   "kind": "media",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "Main Discord server of The Citadel: support and collaboration requests.",
+    "it": "Server Discord principale di The Citadel: supporto e richieste di collaborazione."
+   },
+   "tech": [],
+   "version": "",
+   "links": [
+    {
+     "label": "Discord",
+     "url": "https://discord.gg/a63x9C8D5z"
+    }
+   ],
+   "cat": "media"
+  },
+  {
+   "id": "preachers",
+   "stack": "media",
+   "floor": 2,
+   "name": {
+    "en": "Preachers of the Citadel",
+    "it": "Preachers of the Citadel"
+   },
+   "tag": "youtube",
+   "kind": "media",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "Main YouTube channel of The Citadel.",
+    "it": "Canale YouTube principale di The Citadel."
+   },
+   "tech": [],
+   "version": "",
+   "links": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@TheCitadel_v0.01"
+    }
+   ],
+   "cat": "media"
+  },
+  {
+   "id": "team-citadel",
+   "stack": "media",
+   "floor": 3,
+   "name": {
+    "en": "Team Citadel",
+    "it": "Team Citadel"
+   },
+   "tag": "youtube",
+   "kind": "media",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "YouTube channel about game development.",
+    "it": "Canale YouTube di game development."
+   },
+   "tech": [],
+   "version": "",
+   "links": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@TeamCitadel-086"
+    }
+   ],
+   "cat": "media"
+  },
+  {
+   "id": "meta-suite",
+   "stack": "media",
+   "floor": 4,
+   "name": {
+    "en": "Meta Suite",
+    "it": "Meta Suite"
+   },
+   "tag": "meta",
+   "kind": "media",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "Instagram profile and Facebook page of The Citadel.",
+    "it": "Profilo Instagram e pagina Facebook di The Citadel."
+   },
+   "tech": [],
+   "version": "",
+   "links": [
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/the_citadel.086/"
+    },
+    {
+     "label": "Facebook",
+     "url": "https://www.facebook.com/profile.php?id=61597038966534"
+    }
+   ],
+   "cat": "media"
+  }
+ ]
+}

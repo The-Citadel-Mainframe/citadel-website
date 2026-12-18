@@ -3,61 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>404 — Page not found | The Citadel</title>
-<meta name="description" content="The page you were looking for does not exist on The Citadel website.">
-<meta name="robots" content="noindex, follow">
-<meta name="theme-color" content="#050000">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="no-referrer">
-<meta property="og:title" content="404 — Page not found | The Citadel">
-<meta property="og:description" content="The page you were looking for does not exist on The Citadel website.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://the-citadel-mainframe.github.io/citadel-website/404.html">
-<meta property="og:site_name" content="The Citadel">
-<meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://the-citadel-mainframe.github.io/citadel-website/assets/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Citadel emblem: a red and black shield with a padlock and a code symbol">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="404 — Page not found | The Citadel">
-<meta name="twitter:description" content="The page you were looking for does not exist on The Citadel website.">
-<meta name="twitter:image" content="https://the-citadel-mainframe.github.io/citadel-website/assets/og-image.png">
+<title data-en="404 - Page not found | The Citadel" data-it="404 - Pagina non trovata | The Citadel">404 - Page not found | The Citadel</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0203">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="css/terminal.css">
+<link rel="stylesheet" href="css/map.css">
+<link rel="stylesheet" href="css/page.css">
 <link rel="stylesheet" href="games/escape-subsector-086/style.css">
 </head>
-<body data-page="404">
-<a class="skip" href="#main">Skip to content</a>
-<div class="screen">
-<div class="statusbar"><span><span class="led"></span><b>CITADEL-OS v1.0</b> // CONTINUITY PROTOCOL</span><span>SYS.TIME <span id="clock">--:--</span> // LINK: SECURE</span></div>
-
+<body class="doc">
+<header class="bar"><a href="index.html">&gt; citadel_stack --map</a><span class="hr"><span class="langs" role="group" aria-label="Language"><button type="button" class="lg" data-lang="en" aria-pressed="true">EN</button><button type="button" class="lg" data-lang="it" aria-pressed="false">IT</button></span></span></header>
 <main id="main">
-
-<h1 class="page">Error 404</h1>
-<pre class="ascii err" aria-hidden="true">+-------------------------------+
-|  SIGNAL LOST                  |
-|  SECTOR NOT FOUND IN REGISTRY |
-+-------------------------------+</pre>
-<p>The requested page does not exist in the Citadel registry.</p>
-
-<h2>Signal lost &mdash; play while you wait</h2>
-<p class="dim">The Citadel left a terminal running. Survive Subsector 086. Works offline.</p>
+<h1><span lang="en">Error 404</span><span lang="it">Errore 404</span></h1>
+<p><span lang="en">The requested page does not exist.</span><span lang="it">La pagina richiesta non esiste.</span></p>
 <div class="es-host" data-escape-game></div>
-
-<div class="backbar"><a class="btn" href="index.html">Back to Terminal</a></div>
+<div class="cta"><a class="btn" href="index.html"><span lang="en">Back to map</span><span lang="it">Torna alla mappa</span></a></div>
 </main>
-<div class="rule" aria-hidden="true">════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════</div>
-<footer>
-<p class="motto">The Citadel — a bastion dedicated to Continuity</p>
-<p>&copy; <span class="year">2026</span> Citadel. All rights reserved. <a href="contact.html">Contact</a></p>
-</footer>
-</div>
+<footer class="bar"><span>The Citadel</span></footer>
 <script src="js/i18n.js"></script>
-<script src="js/config.js"></script>
-<script src="js/terminal.js"></script>
-<script src="js/player.js"></script>
+<script src="js/page.js"></script>
 <script src="games/escape-subsector-086/game.js"></script>
 <script src="js/offline.js"></script>
 </body>
