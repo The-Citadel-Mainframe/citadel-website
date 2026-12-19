@@ -370,6 +370,34 @@
    "cat": "clients"
   },
   {
+   "id": "uplink",
+   "stack": "software",
+   "floor": 3,
+   "name": {
+    "en": "Citadel Uplink",
+    "it": "Citadel Uplink"
+   },
+   "tag": "windows",
+   "kind": "app",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "Windows software for diagnostics, non-destructive repairs, backups and screen control of Android and iPhone / iPad devices. Includes official-firmware update and restore for iOS and Android.",
+    "it": "Software Windows per diagnostica, riparazioni non distruttive, backup e controllo schermo di dispositivi Android e iPhone / iPad. Include aggiornamento e ripristino con firmware ufficiale per iOS e Android."
+   },
+   "tech": [
+    "Python",
+    "PySide6"
+   ],
+   "version": "0.2.0",
+   "links": [],
+   "notice": {
+    "en": "Closed source. Private software for members of The Citadel.",
+    "it": "Codice chiuso. Software privato per i membri di The Citadel."
+   },
+   "cat": "apps"
+  },
+  {
    "id": "megastructure",
    "stack": "media",
    "floor": 1,
