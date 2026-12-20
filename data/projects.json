@@ -342,7 +342,7 @@
    "state": "active",
    "draft": true,
    "desc": {
-    "en": "Client work for Dual Brothers Tech (repair lab). Three products: static website (Italian, WhatsApp repair-request form), Android diagnostics app 1.0.0 (no permissions, no account, no tracking; Google Play release prepared) and DBT Gestionale 1.4.0, a private Windows management software (repairs, movements, dashboard, Excel import, encrypted backups, LAN sync with hybrid post-quantum encryption, signed updates).",
+    "en": "Client work for Dual Brothers Tech (repair lab). Three products: static website (Italian, WhatsApp repair-request form), Android diagnostics app 1.0.0 (no permissions, no account, no tracking; Google Play release prepared) and DBT Gestionale 1.4.0, private Windows management software (repairs, movements, dashboard, Excel import, encrypted backups, LAN sync with hybrid post-quantum encryption, signed updates).",
     "it": "Lavori per Dual Brothers Tech (laboratorio di riparazioni). Tre prodotti: sito statico (italiano, modulo di richiesta riparazione via WhatsApp), app Android di diagnostica 1.0.0 (nessun permesso, nessun account, nessun tracciamento; pubblicazione su Google Play preparata) e DBT Gestionale 1.4.0, software gestionale Windows privato (riparazioni, movimenti, dashboard, importazione Excel, backup cifrati, sincronizzazione LAN con crittografia post-quantistica ibrida, aggiornamenti firmati)."
    },
    "tech": [

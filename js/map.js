@@ -4,14 +4,14 @@ var NS="http://www.w3.org/2000/svg",C=Math.sqrt(3)/2,L=36,PITCH=L*1.12,BG="#0A02
 var I18=window.CitadelI18n||{lang:"en",set:function(){}},lang=I18.lang==="it"?"it":"en";
 var UIS={en:{close:"Close",zin:"Zoom in",zout:"Zoom out",reset:"Reset view",tech:"Stack",ver:"Version",status:"Status",feat:"Features",
  st:{active:"Active",completed:"Completed",archived:"Archived"},draft:"DRAFT: not confirmed by the client",
- skip:"Skip to project list",projects:"Projects",nike:"NAO: project not affiliated with Nike",f_all:"all",
+ skip:"Skip to project list",projects:"Projects",nike:"NAO: project not affiliated with Nike",f_all:"all",desc:"The Citadel is an independent technology and game development collective: Android apps, software, videogames and commissions. Interactive map of projects.",f_apps:"apps",f_clients:"clients",f_media:"media",title:"The Citadel | Independent Technology & Game Development",
  help:["commands:","  help                     this list","  ls [apps|clients|media]  list projects","  open <id|name>           open a project","  filter <all|apps|clients|media>","  lang <en|it>             language","  close                    close card","  clear"],
  unk:"unknown command: ",noMatch:"no project: ",many:"multiple matches: ",opened:"opened: ",filt:"filter: ",langset:"language: ",bad:"invalid argument: ",loading:"[ LOADING... ]",unavail:"[ UNAVAILABLE ]",map:"Isometric map of projects"},
  it:{close:"Chiudi",zin:"Ingrandisci",zout:"Riduci",reset:"Ripristina vista",tech:"Stack",ver:"Versione",status:"Stato",feat:"Caratteristiche",
  st:{active:"Attivo",completed:"Completato",archived:"Archiviato"},draft:"BOZZA: non confermata dal cliente",
- skip:"Vai alla lista dei progetti",projects:"Progetti",nike:"NAO: progetto non affiliato a Nike",f_all:"tutti",
+ skip:"Vai alla lista dei progetti",projects:"Progetti",nike:"NAO: progetto non affiliato a Nike",f_all:"tutti",desc:"The Citadel è un collettivo indipendente di sviluppo tecnologico e videogiochi: app Android, software, videogiochi e commissioni. Mappa interattiva dei progetti.",f_apps:"app",f_clients:"clienti",f_media:"media",title:"The Citadel | Tecnologia e videogiochi indipendenti",
  help:["comandi:","  help                     questa lista","  ls [apps|clients|media]  elenca i progetti","  open <id|nome>           apri un progetto","  filter <all|apps|clients|media>","  lang <en|it>             lingua","  close                    chiudi scheda","  clear"],
- unk:"comando sconosciuto: ",noMatch:"nessun progetto: ",many:"piu risultati: ",opened:"aperto: ",filt:"filtro: ",langset:"lingua: ",bad:"argomento non valido: ",loading:"[ CARICAMENTO... ]",unavail:"[ NON DISPONIBILE ]",map:"Mappa isometrica dei progetti"}};
+ unk:"comando sconosciuto: ",noMatch:"nessun progetto: ",many:"più risultati: ",opened:"aperto: ",filt:"filtro: ",langset:"lingua: ",bad:"argomento non valido: ",loading:"[ CARICAMENTO... ]",unavail:"[ NON DISPONIBILE ]",map:"Mappa isometrica dei progetti"}};
 var UI=UIS[lang],filter="all";
 var RM=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 var booted=false,D,host,svg,card,POS={},byId={},view,curId=null,home,dragged=false;
@@ -156,7 +156,7 @@ function renderList(){var lb=document.getElementById("list-body");lb.innerHTML="
 function statics(){UI=UIS[lang];
  Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"),function(n){var v=UI[n.getAttribute("data-i18n")];if(v)n.textContent=v});
  Array.prototype.forEach.call(document.querySelectorAll(".lg"),function(b){b.setAttribute("aria-pressed",b.getAttribute("data-lang")===lang?"true":"false")});
- host.setAttribute("aria-label",UI.map)}
+ document.title=UI.title;var md=document.querySelector("meta[name=description]");if(md)md.setAttribute("content",UI.desc);host.setAttribute("aria-label",UI.map)}
 function rebuild(){var keep=view;build();view=keep;apply();applyFilter();if(curId){mark(curId);showCard(byId[curId])}controls_labels()}
 function controls_labels(){var b=host.parentNode.querySelectorAll(".controls .ctl");[UI.zin,UI.zout,UI.reset].forEach(function(t,i){if(b[i])b[i].setAttribute("aria-label",t)})}
 function setLang(l){if(l===lang)return;I18.set(l);lang=I18.lang==="it"?"it":"en";statics();renderList();rebuild();applyFilter()}
