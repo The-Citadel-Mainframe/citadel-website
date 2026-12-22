@@ -37,7 +37,7 @@
   {
    "id": "media",
    "n": "04",
-   "title": "SOCIAL MEDIA",
+   "title": "THE CITADEL SOCIAL NET",
    "building": 4,
    "pos": [
     360,
@@ -398,109 +398,87 @@
    "cat": "apps"
   },
   {
-   "id": "megastructure",
+   "id": "social-net",
    "stack": "media",
    "floor": 1,
    "name": {
-    "en": "The Citadel Megastructure",
-    "it": "The Citadel Megastructure"
+    "en": "The Citadel Social Net",
+    "it": "The Citadel Social Net"
    },
-   "tag": "discord",
+   "tag": "net",
    "kind": "media",
    "state": "active",
    "draft": false,
    "desc": {
-    "en": "Main Discord server of The Citadel: support and collaboration requests.",
-    "it": "Server Discord principale di The Citadel: supporto e richieste di collaborazione."
+    "en": "Official profiles of The Citadel. Select an avatar to open the profile.",
+    "it": "Profili ufficiali di The Citadel. Seleziona un avatar per aprire il profilo."
    },
    "tech": [],
    "version": "",
-   "links": [
+   "links": [],
+   "avatars": [
     {
      "label": "Discord",
+     "sub": {
+      "en": "Megastructure: support and collaboration",
+      "it": "Megastructure: supporto e collaborazioni"
+     },
+     "img": "assets/social/discord.png",
      "url": "https://discord.gg/a63x9C8D5z"
-    }
-   ],
-   "cat": "media"
-  },
-  {
-   "id": "preachers",
-   "stack": "media",
-   "floor": 2,
-   "name": {
-    "en": "Preachers of the Citadel",
-    "it": "Preachers of the Citadel"
-   },
-   "tag": "youtube",
-   "kind": "media",
-   "state": "active",
-   "draft": false,
-   "desc": {
-    "en": "Main YouTube channel of The Citadel.",
-    "it": "Canale YouTube principale di The Citadel."
-   },
-   "tech": [],
-   "version": "",
-   "links": [
+    },
     {
      "label": "YouTube",
+     "sub": {
+      "en": "Preachers of the Citadel",
+      "it": "Preachers of the Citadel"
+     },
+     "img": "assets/social/youtube.png",
      "url": "https://www.youtube.com/@TheCitadel_v0.01"
-    }
-   ],
-   "cat": "media"
-  },
-  {
-   "id": "team-citadel",
-   "stack": "media",
-   "floor": 3,
-   "name": {
-    "en": "Team Citadel",
-    "it": "Team Citadel"
-   },
-   "tag": "youtube",
-   "kind": "media",
-   "state": "active",
-   "draft": false,
-   "desc": {
-    "en": "YouTube channel about game development.",
-    "it": "Canale YouTube di game development."
-   },
-   "tech": [],
-   "version": "",
-   "links": [
+    },
     {
      "label": "YouTube",
+     "sub": {
+      "en": "Team Citadel: game development",
+      "it": "Team Citadel: game development"
+     },
+     "img": "assets/social/youtube.png",
      "url": "https://www.youtube.com/@TeamCitadel-086"
-    }
-   ],
-   "cat": "media"
-  },
-  {
-   "id": "meta-suite",
-   "stack": "media",
-   "floor": 4,
-   "name": {
-    "en": "Meta Suite",
-    "it": "Meta Suite"
-   },
-   "tag": "meta",
-   "kind": "media",
-   "state": "active",
-   "draft": false,
-   "desc": {
-    "en": "Instagram profile and Facebook page of The Citadel.",
-    "it": "Profilo Instagram e pagina Facebook di The Citadel."
-   },
-   "tech": [],
-   "version": "",
-   "links": [
+    },
     {
      "label": "Instagram",
+     "sub": {
+      "en": "the_citadel.086",
+      "it": "the_citadel.086"
+     },
+     "img": "assets/social/instagram.png",
      "url": "https://www.instagram.com/the_citadel.086/"
     },
     {
      "label": "Facebook",
+     "sub": {
+      "en": "The Citadel page",
+      "it": "Pagina The Citadel"
+     },
+     "img": "assets/social/facebook.png",
      "url": "https://www.facebook.com/profile.php?id=61597038966534"
+    },
+    {
+     "label": "GitHub",
+     "sub": {
+      "en": "The-Citadel-Mainframe",
+      "it": "The-Citadel-Mainframe"
+     },
+     "img": "assets/social/github.png",
+     "url": "https://github.com/The-Citadel-Mainframe"
+    },
+    {
+     "label": "Steam",
+     "sub": {
+      "en": "The Citadel Tech Collective: community group",
+      "it": "The Citadel Tech Collective: gruppo della community"
+     },
+     "img": "assets/social/steam.png",
+     "url": "https://steamcommunity.com/groups/thecitadeltechcollective"
     }
    ],
    "cat": "media"

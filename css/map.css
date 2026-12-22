@@ -106,3 +106,12 @@ body.es-open{overflow:hidden}
 .map .lab.dim{opacity:.22}
 
 #list{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+
+#card .avatars{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}
+#card .av{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 6px 8px;border:1px solid var(--line);text-decoration:none;text-align:center;min-height:44px;position:relative}
+#card .av::before{content:"";position:absolute;left:-1px;top:-1px;width:10px;height:10px;border-left:2px solid var(--line);border-top:2px solid var(--line)}
+#card .av img{width:96px;height:96px;max-width:100%;height:auto;aspect-ratio:1;border:1px solid var(--line);}
+#card .av .n{text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+#card .av .s{color:var(--txt2);font-size:12px;line-height:1.25}
+#card .av:hover,#card .av:focus-visible{background:var(--line);color:var(--bg);outline:none}
+#card .av:hover .s,#card .av:focus-visible .s{color:var(--bg)}

@@ -115,6 +115,7 @@ function showCard(p){
  if(p.tech&&p.tech.length)row(card,UI.tech,p.tech.join(", "));
  T(p.desc).split("\n\n").forEach(function(x){card.appendChild(h("p",null,x))});
  if(p.features){var f=T(p.features),ul=h("ul");f.forEach(function(x){ul.appendChild(h("li",null,x))});card.appendChild(h("h3",null,UI.feat));card.appendChild(ul)}
+ if(p.avatars){var g=h("ul","avatars");p.avatars.forEach(function(v){var li=h("li"),a=h("a","av");a.href=v.url;a.target="_blank";a.rel="noopener noreferrer";var im=h("img");im.src=v.img;im.alt="";im.width=96;im.height=96;im.loading="lazy";a.appendChild(im);a.appendChild(h("span","n",v.label));a.appendChild(h("span","s",T(v.sub)));li.appendChild(a);g.appendChild(li)});card.appendChild(g)}
  if(p.notice)card.appendChild(h("p","t2",T(p.notice)));
  if(p.links&&p.links.length){var d=h("div","links");p.links.forEach(function(l){var a;if(l.action==="play-escape"){a=h("button","btn",T(l.label));a.type="button";a.addEventListener("click",function(){openGame(a)})}else{a=h("a","btn",T(l.label));a.href=l.url;a.rel="noopener noreferrer";if(/^https?:/.test(l.url))a.target="_blank"}d.appendChild(a)});card.appendChild(d)}
  card.hidden=false;card.setAttribute("aria-labelledby","card-h");host.parentNode.classList.add("open")}
