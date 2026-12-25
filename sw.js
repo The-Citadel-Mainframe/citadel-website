@@ -1,5 +1,5 @@
 /* Citadel service worker — offline support. Bump VERSION when files change. */
-var VERSION = "citadel-v17";
+var VERSION = "citadel-v18";
 var CORE = ["./","index.html","commissions.html","about.html","404.html","home.html","project.html","contact.html",
   "css/map.css","css/page.css","js/i18n.js","js/map.js","js/player.js","js/page.js","js/offline.js","js/redirect.js","data/projects.json",
   "games/escape-subsector-086/game.js","games/escape-subsector-086/style.css",

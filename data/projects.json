@@ -44,6 +44,17 @@
     -150
    ],
    "side": "right"
+  },
+  {
+   "id": "demo",
+   "n": "05",
+   "title": "DEMO DEV",
+   "building": 5,
+   "pos": [
+    -360,
+    130
+   ],
+   "side": "left"
   }
  ],
  "projects": [
@@ -482,6 +493,68 @@
     }
    ],
    "cat": "media"
+  },
+  {
+   "id": "demo-gestionale",
+   "stack": "demo",
+   "floor": 1,
+   "name": {
+    "en": "Citadel Management Software Demo",
+    "it": "Demo Gestionale Citadel"
+   },
+   "tag": "demo",
+   "kind": "app",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "Interactive demo of the typical Citadel management software. Colors and logo can be customized.",
+    "it": "Demo interattiva del gestionale tipico Citadel. Colori e logo sono personalizzabili."
+   },
+   "tech": [],
+   "version": "",
+   "notice": {
+    "en": "Fictitious data, stored only in your browser.",
+    "it": "Dati fittizi, salvati solo nel tuo browser."
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Open demo",
+      "it": "Apri demo"
+     },
+     "url": "https://the-citadel-mainframe.github.io/gestionale-demo/"
+    }
+   ],
+   "cat": "apps"
+  },
+  {
+   "id": "demo-ashes",
+   "stack": "demo",
+   "floor": 2,
+   "name": {
+    "en": "Ashes of a Solar System Demo",
+    "it": "Demo Ashes of a Solar System"
+   },
+   "tag": "demo",
+   "kind": "game",
+   "state": "active",
+   "draft": false,
+   "desc": {
+    "en": "Browser demo of Ashes of a Solar System.",
+    "it": "Demo nel browser di Ashes of a Solar System."
+   },
+   "tech": [],
+   "version": "0.7.0",
+   "links": [
+    {
+     "label": {
+      "en": "Open demo",
+      "it": "Apri demo"
+     },
+     "url": "https://the-citadel-mainframe.github.io/ashes-demo/"
+    }
+   ],
+   "cat": "apps"
   }
  ]
 }
