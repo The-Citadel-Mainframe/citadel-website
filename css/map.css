@@ -126,3 +126,7 @@ body.es-open{overflow:hidden}
  .map .lab[data-for]{display:none}
  .map .hit{stroke:transparent;stroke-width:28;stroke-linejoin:round}
 }
+
+#card .btn.pri{background:var(--line);color:var(--bg)}
+#card .btn.pri:hover,#card .btn.pri:focus-visible{background:var(--bg);color:var(--line);outline:1px solid var(--line)}
+#card .btn.ext::after{content:"";width:.8em;height:.8em;margin-left:.5em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3 1h6v6M9 1L1 9' fill='none' stroke='black' stroke-width='1.6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3 1h6v6M9 1L1 9' fill='none' stroke='black' stroke-width='1.6'/%3E%3C/svg%3E") center/contain no-repeat}
