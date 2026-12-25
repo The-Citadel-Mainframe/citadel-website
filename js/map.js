@@ -4,12 +4,12 @@ var NS="http://www.w3.org/2000/svg",C=Math.sqrt(3)/2,L=36,PITCH=L*1.12,BG="#0A02
 var I18=window.CitadelI18n||{lang:"en",set:function(){}},lang=I18.lang==="it"?"it":"en";
 var UIS={en:{close:"Close",zin:"Zoom in",zout:"Zoom out",reset:"Reset view",tech:"Stack",ver:"Version",status:"Status",feat:"Features",
  st:{active:"Active",completed:"Completed",archived:"Archived"},draft:"DRAFT: not confirmed by the client",
- skip:"Skip to project list",projects:"Projects",nike:"NAO: project not affiliated with Nike",f_all:"all",desc:"The Citadel is an independent technology and game development collective: Android apps, software, videogames and commissions. Interactive map of projects.",f_apps:"apps",f_clients:"clients",f_media:"media",title:"The Citadel | Independent Technology & Game Development",
+ skip:"Skip to project list",projects:"Projects",nike:"NAO: project not affiliated with Nike",f_all:"all",hint:"Select a cube to explore a project. Use the filters to narrow the map.",hintx:"Dismiss",desc:"The Citadel is an independent technology and game development collective: Android apps, software, videogames and commissions. Interactive map of projects.",f_apps:"apps",f_clients:"clients",f_media:"media",title:"The Citadel | Independent Technology & Game Development",
  help:["commands:","  help                     this list","  ls [apps|clients|media]  list projects","  open <id|name>           open a project","  filter <all|apps|clients|media>","  lang <en|it>             language","  close                    close card","  clear"],
  unk:"unknown command: ",noMatch:"no project: ",many:"multiple matches: ",opened:"opened: ",filt:"filter: ",langset:"language: ",bad:"invalid argument: ",loading:"[ LOADING... ]",unavail:"[ UNAVAILABLE ]",map:"Isometric map of projects"},
  it:{close:"Chiudi",zin:"Ingrandisci",zout:"Riduci",reset:"Ripristina vista",tech:"Stack",ver:"Versione",status:"Stato",feat:"Caratteristiche",
  st:{active:"Attivo",completed:"Completato",archived:"Archiviato"},draft:"BOZZA: non confermata dal cliente",
- skip:"Vai alla lista dei progetti",projects:"Progetti",nike:"NAO: progetto non affiliato a Nike",f_all:"tutti",desc:"The Citadel è un collettivo indipendente di sviluppo tecnologico e videogiochi: app Android, software, videogiochi e commissioni. Mappa interattiva dei progetti.",f_apps:"app",f_clients:"clienti",f_media:"media",title:"The Citadel | Tecnologia e videogiochi indipendenti",
+ skip:"Vai alla lista dei progetti",projects:"Progetti",nike:"NAO: progetto non affiliato a Nike",f_all:"tutti",hint:"Seleziona un cubo per esplorare un progetto. Usa i filtri per restringere la mappa.",hintx:"Chiudi",desc:"The Citadel è un collettivo indipendente di sviluppo tecnologico e videogiochi: app Android, software, videogiochi e commissioni. Mappa interattiva dei progetti.",f_apps:"app",f_clients:"clienti",f_media:"media",title:"The Citadel | Tecnologia e videogiochi indipendenti",
  help:["comandi:","  help                     questa lista","  ls [apps|clients|media]  elenca i progetti","  open <id|nome>           apri un progetto","  filter <all|apps|clients|media>","  lang <en|it>             lingua","  close                    chiudi scheda","  clear"],
  unk:"comando sconosciuto: ",noMatch:"nessun progetto: ",many:"più risultati: ",opened:"aperto: ",filt:"filtro: ",langset:"lingua: ",bad:"argomento non valido: ",loading:"[ CARICAMENTO... ]",unavail:"[ NON DISPONIBILE ]",map:"Mappa isometrica dei progetti"}};
 var UI=UIS[lang],filter="all";
@@ -59,7 +59,7 @@ function build(){
   el("polygon",{points:pts([[x,y0-f/2],[x+f*C,y0],[x,y0+f/2],[x-f*C,y0]]),fill:BG,stroke:DIM,"stroke-width":W2},g);
   ps.forEach(function(p,i){var yy=y0-i*PITCH;cube(g,x,yy,p);label(g,x,yy,st.side,p)});
   el("text",{x:x,y:y0-(ps.length-1)*PITCH-L*1.5-14,"text-anchor":"middle","class":"lbl lab"},g).textContent=st.n+" // "+st.title});
- host.innerHTML="";host.appendChild(svg);if(!RM&&!booted){booted=true;boot()}}
+ host.innerHTML="";host.appendChild(svg);showHint();if(!RM&&!booted){booted=true;boot()}}
 function boot(){svg.classList.add("booting");
  var ss=svg.querySelectorAll(".stack");
  Array.prototype.forEach.call(ss,function(g,i){Array.prototype.forEach.call(g.querySelectorAll(".cube"),function(c,j){
@@ -119,14 +119,16 @@ function showCard(p){
  if(p.notice)card.appendChild(h("p","t2",T(p.notice)));
  if(p.links&&p.links.length){var d=h("div","links");p.links.forEach(function(l){var a;if(l.action==="play-escape"){a=h("button","btn",T(l.label));a.type="button";a.addEventListener("click",function(){openGame(a)})}else{a=h("a","btn",T(l.label));a.href=l.url;a.rel="noopener noreferrer";if(/^https?:/.test(l.url))a.target="_blank"}d.appendChild(a)});card.appendChild(d)}
  card.hidden=false;card.setAttribute("aria-labelledby","card-h");host.parentNode.classList.add("open")}
-function mark(id){var a=svg.querySelector(".cube.active");if(a)a.classList.remove("active");var n=id&&svg.querySelector('.cube[data-id="'+id+'"]');if(n)n.classList.add("active")}
-function openCard(id,push){var p=byId[id];if(!p)return;curId=id;mark(id);showCard(p);
+function mark(id){var a=svg.querySelector(".cube.active");if(a)a.classList.remove("active");var n=id&&svg.querySelector('.cube[data-id="'+id+'"]');if(n)n.classList.add("active");Array.prototype.forEach.call(svg.querySelectorAll(".lab[data-for]"),function(x){x.classList.toggle("on",!!id&&x.getAttribute("data-for")===id)})}
+function openCard(id,push){var p=byId[id];if(!p)return;hideHint();curId=id;mark(id);showCard(p);
  var s=size(),wide=s.w>=760,w=Math.min(900,s.w/(wide?1.6:1.2)),c=POS[id],v=fit(c[0],c[1],w);
  if(wide)v.x+=w*.14;else v.y+=v.w*s.h/s.w*.3;
  go(clampV(v));
  if(push&&location.hash!=="#"+id)history.pushState(null,"","#"+id);
  var b=card.querySelector(".close");if(b)b.focus({preventScroll:true});
  host.parentNode.scrollIntoView({block:"start",behavior:RM?"auto":"smooth"})}
+function showHint(){var seen=0;try{seen=localStorage.getItem("citadel-hint")}catch(x){}if(seen||document.getElementById("hint"))return;var d=h("div","hint"),b=h("button","ctl",UI.hintx);d.id="hint";d.setAttribute("role","note");d.appendChild(h("span",null,UI.hint));b.type="button";b.addEventListener("click",hideHint);d.appendChild(b);host.parentNode.appendChild(d)}
+function hideHint(){var e=document.getElementById("hint");if(e)e.remove();try{localStorage.setItem("citadel-hint","1")}catch(x){}}
 function closeCard(clear){var id=curId;curId=null;mark(null);card.hidden=true;host.parentNode.classList.remove("open");
  if(clear&&location.hash)history.pushState(null,"",location.pathname+location.search);
  go(homeView());var n=id&&svg.querySelector('.hit[tabindex][data-id="'+id+'"]');if(n)n.focus({preventScroll:true})}
@@ -144,7 +146,7 @@ function applyFilter(){
  Array.prototype.forEach.call(document.querySelectorAll("#list-body li"),function(li){var p=byId[li.id.slice(2)];li.hidden=!match(p)});
  Array.prototype.forEach.call(document.querySelectorAll("#list-body .stack"),function(s){s.hidden=!s.querySelector("li:not([hidden])")});
  Array.prototype.forEach.call(document.querySelectorAll(".chip[data-filter]"),function(b){b.setAttribute("aria-pressed",b.getAttribute("data-filter")===filter?"true":"false")})}
-function setFilter(f){filter=f;applyFilter()}
+function setFilter(f){hideHint();filter=f;applyFilter()}
 function renderList(){var lb=document.getElementById("list-body");lb.innerHTML="";
  D.stacks.forEach(function(st){var sec=h("div","stack");sec.appendChild(h("h3",null,st.n+" // "+st.title));var ul=h("ul");
   D.projects.filter(function(p){return p.stack===st.id}).sort(function(a,b){return a.floor-b.floor}).forEach(function(p){var li=h("li");li.id="p-"+p.id;

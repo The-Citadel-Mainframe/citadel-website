@@ -1,5 +1,6 @@
 (function(){
 "use strict";
+if(window.matchMedia&&window.matchMedia("(max-width:759px)").matches)return;
 /* Mini player: playlist, 50% start volume, state kept in sessionStorage. Audio loads only when playback starts. */
 var TRACKS=[{title:"Rooftops of the Subsector 086",artist:"CDAI",src:"audio/rooftops-subsector-086.mp3"},{title:"Mainframe Dojo",artist:"Cephalon Hely",src:"audio/mainframe-dojo.mp3"}];
 function T(s){return window.CitadelI18n?window.CitadelI18n.t(s):s}

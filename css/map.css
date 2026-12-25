@@ -115,3 +115,14 @@ body.es-open{overflow:hidden}
 #card .av .s{color:var(--txt2);font-size:12px;line-height:1.25}
 #card .av:hover,#card .av:focus-visible{background:var(--line);color:var(--bg);outline:none}
 #card .av:hover .s,#card .av:focus-visible .s{color:var(--bg)}
+
+#hint span{flex:1;min-width:0;line-height:1.2}
+#hint{width:max-content;position:absolute;z-index:2;left:50%;bottom:12px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;max-width:calc(100% - 24px);padding:6px 6px 6px 12px;background:var(--bg);border:1px solid var(--line)}
+#hint .ctl{min-height:44px;min-width:44px;padding:0 12px;background:var(--bg);color:var(--line);border:1px solid var(--line);font:inherit;text-transform:uppercase;cursor:pointer}
+#hint .ctl:hover,#hint .ctl:focus-visible{background:var(--line);color:var(--bg);outline:none}
+@media (max-width:759px){
+ #player{display:none}
+ body{padding-bottom:0}
+ .map .lab[data-for]{display:none}
+ .map .hit{stroke:transparent;stroke-width:28;stroke-linejoin:round}
+}
